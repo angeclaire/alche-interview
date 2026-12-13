@@ -2,6 +2,8 @@
 """
 Module that builds Pascal's triangle
 """
+
+
 def pascal_triangle(n):
     """
     Return Pascal's triangle of n rows as a list of lists of integers.
